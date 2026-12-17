@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">インフレ体感</string>
+    <string name="nav_play">ゲーム</string>
+    <string name="nav_lab">体感ラボ</string>
+    <string name="nav_learn">まなぶ</string>
+    <string name="cd_hero_banner">物価上昇と身近な商品を表現したイラスト</string>
+    <string name="cd_learn_banner">通貨価値と物価のバランスを表現したイラスト</string>
+    <string name="cd_back">戻る</string>
+    <string name="cd_restart">最初からやり直す</string>
+    <string name="cd_quiz_icon">クイズ</string>
+    <string name="cd_info_icon">解説</string>
+    <string name="cd_chart_summary">名目資産と実質購買力の推移グラフ</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "インフレ体感",
+  "description": "物価上昇と購買力の変化を20年シミュレーションで体感しながら学べる経済学習ゲーム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
